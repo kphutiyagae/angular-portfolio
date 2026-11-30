@@ -1,18 +1,20 @@
-
 <ion-content>
-  <div class="landing-page">
-    <div class="landing-page__content">
-      <div class="content__header">
-        <p>It works</p>
-      </div>
-      <div class="content__hero-section">
-        <p>Hero</p>
-      </div>
-      <div class="content__info-section">
-        <p>Info</p>
-      </div>
-      <div class="content__contacts-section">
-        <p>Contacts</p>
+    <!-- <div class="preloader-panel left" #leftPanel></div>
+    <div class="preloader-panel right" #rightPanel></div>
+    <div class="counter" #counter>{{ percentageCounter() }}<span>%</span></div> -->
+ 
+    <div class="content">
+      <div class="loader" [ngClass]="{'loader-hide' : isDoneLoading()}"></div>
+      <div class="content__body" [ngClass]="{'content-show' : isDoneLoading()}">
+        <div class="body__text">
+          <p class="text__title">Recording in progress...</p>
+          <p class="text__subtitle">This site is getting a fresh coat of polish, but I'm ready to work right now. <br>
+            <br> Need a voice for your next project? <br> Get in touch through any of the links below — demos and rates available on request.</p>
+        </div>
+        <div class="body__links"></div>
       </div>
     </div>
-  </div>
+
+  
+
+</ion-content>  
