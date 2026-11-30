@@ -4,15 +4,15 @@
     <div class="counter" #counter>{{ percentageCounter() }}<span>%</span></div> -->
  
     <div class="content">
-        <div class="loader" [ngClass]="{'hide' : isDoneLoading()}"></div>
-      <!-- <div class="content__body">
+      <div class="loader" [ngClass]="{'loader-hide' : isDoneLoading()}"></div>
+      <div class="content__body" [ngClass]="{'content-show' : isDoneLoading()}">
         <div class="body__text">
           <p class="text__title">Recording in progress...</p>
           <p class="text__subtitle">This site is getting a fresh coat of polish, but I'm ready to work right now. <br>
             <br> Need a voice for your next project? <br> Get in touch through any of the links below — demos and rates available on request.</p>
         </div>
         <div class="body__links"></div>
-      </div> -->
+      </div>
     </div>
 
   
