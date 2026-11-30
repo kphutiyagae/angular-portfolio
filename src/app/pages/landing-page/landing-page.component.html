@@ -4,7 +4,7 @@
     <div class="counter" #counter>{{ percentageCounter() }}<span>%</span></div> -->
  
     <div class="content">
-        <div class="loader"></div>
+        <div class="loader" [ngClass]="{'hide' : isDoneLoading()}"></div>
       <!-- <div class="content__body">
         <div class="body__text">
           <p class="text__title">Recording in progress...</p>

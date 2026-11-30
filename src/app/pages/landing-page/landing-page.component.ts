@@ -6,17 +6,19 @@ import { Component,
   signal,
   WritableSignal,
   Inject,
-  PLATFORM_ID
+  PLATFORM_ID,
+  afterNextRender
 } from '@angular/core';
-import { isPlatformBrowser } from '@angular/common';
+import { isPlatformBrowser, NgClass } from '@angular/common';
 import { IonCard, IonContent } from '@ionic/angular';
 import { gsap } from 'gsap';
 import { CSSPlugin } from 'gsap/CSSPlugin';
 import { SplitText } from 'gsap/SplitText'
+import { take, timer } from 'rxjs';
 
 @Component({
   selector: 'app-landing-page',
-  imports: [IonCard, IonContent],
+  imports: [IonCard, IonContent, NgClass],
   templateUrl: './landing-page.component.html',
   styleUrl: './landing-page.component.scss',
   standalone: true
@@ -30,10 +32,17 @@ export class LandingPageComponent implements AfterViewInit, OnDestroy {
   @ViewChild('paragraph') paragraph!: ElementRef<HTMLParagraphElement>;
 
   percentageCounter: WritableSignal<number> = signal(0);
+  isDoneLoading: WritableSignal<boolean> = signal(false);
 
   private tl!: gsap.core.Timeline;
 
-  constructor(@Inject(PLATFORM_ID) private platformId: object) {}
+  constructor(@Inject(PLATFORM_ID) private platformId: object) {
+        afterNextRender(() => {
+          timer(2000)
+          .pipe(take(1))
+          .subscribe(() => this.isDoneLoading.set(true));
+    });
+  }
 
   ngAfterViewInit(): void {
     if (!isPlatformBrowser(this.platformId)) {
