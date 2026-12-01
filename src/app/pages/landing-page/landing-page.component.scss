@@ -25,6 +25,14 @@
   overflow: hidden;
 }
 
+p {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  padding-block-start: 0;
+  padding-block-end: 0;
+  } 
+
+
 .preloader-panel {
   position: fixed;
   top: 0;
@@ -62,7 +70,6 @@
   flex-direction: column;
   align-items: center;
   justify-content: start;
-  text-align: center;
   padding-left: $screen-margin-mobile;
   padding-right: $screen-margin-mobile;
   background: $primary-background-color;
@@ -144,23 +151,39 @@
       }
 
       .text__header {
+        font-family: "Instrument Serif", sans-serif;
+        
+        
+        h1 {
+          margin-block-start: 0;
+          margin-block-end: 0;
+          padding-block-start: 0;
+          padding-block-end: 0;
+        }
         .header__title {
-          font-size: 64px;
+          font-size: clamp(64px, 65px, 108px);
           font-weight: 500;
-          line-height: 1.05;
-          margin: 0 0 1rem;
-          font-family: "DM Sans", sans-serif;
           text-align: left;
+          color: $primary-color;
+        }
+
+        .header__subtitle {
+          font-size: clamp(60px, 62px, 108px);
+          font-weight: 500;
+          text-align: left;
+          color: $accent-color;
+          font-style: italic;
         }
       }
-    }
 
-    .text__subtitle {
-      font-size: 16px;
-      width: 100%;
-      // max-width: 40ch;
-      margin: 0 auto;
-      text-align: center;
+      .text__description {
+        font-size: 16px;
+        line-height: 25px;
+        text-align: left;
+        font-family: "DM Sans", sans-serif;
+        color: $text-dark-100;
+        letter-spacing: 0;
+      }
     }
   }
 
