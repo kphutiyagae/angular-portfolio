@@ -1,16 +1,16 @@
 @use "../../../styles/variables" as *;
-@import "../../utils/styles/variables";
+
 
 .landing-page {
   display: flex;
   width: 100%;
   height: 100%;
-  background-color: $secondary-background;
+  background-color: $primary-background-color;
   justify-content: center;
   align-items: center;
 
   .landing-page__content {
-    background-color: $primary-background;
+    background-color: $primary-background-color;
     width: 98%;
     height: 98%;
     border-radius: $border-radius;
@@ -20,7 +20,7 @@
 :host {
   display: block;
   height: 100%;
-  background: $primary-background;
+  background: $primary-background-color;
   color: $text-white;
   overflow: hidden;
 }

@@ -10,15 +10,16 @@ import { Component,
   afterNextRender
 } from '@angular/core';
 import { isPlatformBrowser, NgClass } from '@angular/common';
-import { IonCard, IonContent } from '@ionic/angular';
+import { IonCard, IonContent, IonHeader } from '@ionic/angular';
 import { gsap } from 'gsap';
 import { CSSPlugin } from 'gsap/CSSPlugin';
 import { SplitText } from 'gsap/SplitText'
 import { take, timer } from 'rxjs';
+import { HeaderComponent } from '../../components/header/header.component';
 
 @Component({
   selector: 'app-landing-page',
-  imports: [IonCard, IonContent, NgClass],
+  imports: [IonCard, IonContent, NgClass, HeaderComponent, IonHeader],
   templateUrl: './landing-page.component.html',
   styleUrl: './landing-page.component.scss',
   standalone: true
