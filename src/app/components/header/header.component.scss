@@ -7,13 +7,13 @@
         justify-content: space-between;
         background-color: $primary-background-color;
         height: clamp(88px, 10vh, 100px);
-        // width: 100%;
         margin-left: $screen-margin-mobile;
         margin-right: $screen-margin-mobile;
         font-family: 'DM Sans', sans-serif;
         color: $text-dark;
         line-height: 1.5rem;
         letter-spacing: 0%;
+        border-bottom: 1px solid $separator-color;
 
         p {
             margin-block-start: 0;
@@ -46,7 +46,7 @@
             justify-content: center;
 
             .cta__button {
-                background-color: $accent-color;
+                background-color: $primary-color;
                 color: $text-white;
                 border: none;
                 border-radius: $border-radius;
