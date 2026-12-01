@@ -61,12 +61,13 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: start;
   text-align: center;
-  padding: 2rem;
+  padding-left: $screen-margin-mobile;
+  padding-right: $screen-margin-mobile;
   background: $primary-background-color;
   font-family: "Roboto", sans-serif;
-  color: $text-white;
+  color: $text-dark;
     scrollbar-width: none; /* Firefox, Chrome 121+, Edge 121+, Safari 18.2+ */
   -ms-overflow-style: none; /* Legacy Edge & IE */
 
@@ -106,7 +107,7 @@
     gap: 1rem;
     width: 100%;
     height: 70%;
-    justify-content: center;
+    justify-content: start;
     align-items: center;
     opacity: 0;
     transition: opacity 0.4s ease-in;
@@ -131,7 +132,27 @@
     .body__text {
       display: flex;
       flex-direction: column;
+      align-items: start;
       gap: 1rem;
+
+      .text__eyebrow {
+        font-size: 14px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-top: 44px;
+      }
+
+      .text__header {
+        .header__title {
+          font-size: 64px;
+          font-weight: 500;
+          line-height: 1.05;
+          margin: 0 0 1rem;
+          font-family: "DM Sans", sans-serif;
+          text-align: left;
+        }
+      }
     }
 
     .text__subtitle {

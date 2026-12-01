@@ -10,11 +10,25 @@
       <div class="loader" [ngClass]="{'loader-hide' : isDoneLoading()}"></div>
       <div class="content__body" [ngClass]="{'content-show' : isDoneLoading()}">
         <div class="body__text">
-          <p class="text__title">Recording in progress...</p>
-          <p class="text__subtitle">This site is getting a fresh coat of polish, but I'm ready to work right now. <br>
-            <br> Need a voice for your next project? <br> Get in touch through any of the links below — demos and rates available on request.</p>
+          <p class="text__eyebrow">Website under construction</p>
+          <div class="text__header">
+            <h1 class="header__title">A new look</h1>
+            <h1 class="header__subtitle">The same voice</h1>
+          </div>
+          <p class="text__description">I&#39;m giving my website a little work behind the scenes. But I&#39;m still here to bring your next story to life.</p>
         </div>
-        <div class="body__links"></div>
+        <div class="content__cta">
+          <button class="cta__button">
+            <p>Let's Talk </p>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 13L13 3M5 3h8v8"/>
+            </svg>
+          </button>
+        </div>
+        <div class="content__email-link">
+          <p>Or email me directly</p><br>
+          <a href="mailto:your-email@example.com">your-email@example.com</a>
+        </div>
       </div>
     </div>
 
